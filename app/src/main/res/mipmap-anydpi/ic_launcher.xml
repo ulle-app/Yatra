@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M24,24m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"/>
+    
+    <!-- Temple shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,8 L28,12 L28,16 L32,20 L32,36 L36,36 L36,40 L12,40 L12,36 L16,36 L16,20 L20,16 L20,12 L24,8 Z"/>
+    
+    <!-- Temple door -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M22,28 L22,40 L26,40 L26,28 Q24,26 22,28 Z"/>
+</vector>

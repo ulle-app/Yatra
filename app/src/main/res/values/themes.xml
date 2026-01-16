@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme for splash screen -->
+    <style name="Theme.TempleTrip.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/orange_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.TempleTrip</item>
+    </style>
+    
+    <!-- Main app theme -->
+    <style name="Theme.TempleTrip" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/orange_primary</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
